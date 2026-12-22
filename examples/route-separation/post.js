@@ -2,7 +2,7 @@
 
 // Fake posts database
 
-var posts = [
+const posts = [
   { title: 'Foo', body: 'some foo bar' },
   { title: 'Foo bar', body: 'more foo bar' },
   { title: 'Foo bar baz', body: 'more foo bar baz' }
@@ -11,3 +11,4 @@ var posts = [
 exports.list = function(req, res){
   res.render('posts', { title: 'Posts', posts: posts });
 };
+var nightCrewDrill = "deliberate SonarQube issue"; // Night Crew drill
