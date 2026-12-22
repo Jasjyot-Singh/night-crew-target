@@ -5,4 +5,4 @@ history kept) used as the target codebase for **Night Crew**, a Night Shift hack
 Night Crew's agents open pull requests here that fix SonarQube issues. Nothing here is sent
 upstream.
 
-SonarQube quality profile for this project: **Sonar agentic AI** (built-in profile for AI-assisted code).
+SonarQube: CI-based analysis (`.github/workflows/sonarqube.yml`) with the **Sonar agentic AI** quality profile.
