@@ -39,7 +39,7 @@ app.get('/forget', function(req, res){
 app.post('/', function(req, res){
   var minute = 60000;
 
-  if (req.body && req.body.remember) {
+  if (req.body?.remember) {
     res.cookie('remember', 1, { maxAge: minute })
   }
 
